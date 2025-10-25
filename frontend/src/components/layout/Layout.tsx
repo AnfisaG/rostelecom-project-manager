@@ -129,12 +129,13 @@ const MainLayout: React.FC = () => {
         <div style={{ 
           padding: '16px', 
           textAlign: 'center',
-          borderBottom: '1px solid #f0f0f0'
+          borderBottom: '1px solid #f0f0f0',
+          backgroundColor: '#8A2BE2'
         }}>
-          <Title level={4} style={{ margin: 0, color: '#1e5ba6' }}>
+          <Title level={4} style={{ margin: 0, color: '#FF8C00' }}>
             {collapsed ? 'RT' : 'Ростелеком'}
           </Title>
-          <div style={{ fontSize: '12px', color: '#666' }}>
+          <div style={{ fontSize: '11px', color: '#FF8C00' }}>
             Управление проектами
           </div>
         </div>
@@ -174,10 +175,10 @@ const MainLayout: React.FC = () => {
             <Space style={{ cursor: 'pointer' }}>
               <Avatar icon={<UserOutlined />} />
               <div>
-                <div style={{ fontWeight: 500 }}>
+                <div style={{ fontWeight: 500, lineHeight: 'normal' }}>
                   {currentUser?.name || 'Пользователь'}
                 </div>
-                <div style={{ fontSize: '12px', color: '#666' }}>
+                <div style={{ fontSize: '12px', color: '#666', lineHeight: 'normal' }}>
                   {currentUser ? getRoleName(currentUser.role) : 'Загрузка...'}
                 </div>
               </div>
